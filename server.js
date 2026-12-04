@@ -65,7 +65,7 @@ Balas dalam JSON dengan format: {"ringkasan": "...", "cacat": [{"detik": 0, "pen
 Kalau tidak ada cacat, isi array cacat dengan [].`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash",
+      model: "gemini-3.5-flash-lite",
       contents: [
         {
           role: "user",
